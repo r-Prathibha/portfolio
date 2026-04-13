@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Prathibha R – ISE Student at VVCE Mysuru. Curious learner turning ideas into impactful projects. Explore my skills, projects, and achievements." />
+  <title>Prathibha R | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Bubble Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <canvas id="bubble-canvas"></canvas>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="pixel-bracket">&lt;</span>
+        <span class="logo-text">PR</span>
+        <span class="pixel-bracket">/&gt;</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-item" id="nav-home"><i class="fa-solid fa-house-chimney"></i> HOME</a></li>
+        <li><a href="#about" class="nav-item" id="nav-about"><i class="fa-solid fa-user-astronaut"></i> ABOUT</a></li>
+        <li><a href="#skills" class="nav-item" id="nav-skills"><i class="fa-solid fa-code"></i> SKILLS</a></li>
+        <li><a href="#projects" class="nav-item" id="nav-projects"><i class="fa-solid fa-rocket"></i> PROJECTS</a></li>
+        <li><a href="#achievements" class="nav-item" id="nav-achievements"><i class="fa-solid fa-trophy"></i> WINS</a>
+        </li>
+        <li><a href="#contact" class="nav-item" id="nav-contact"><i class="fa-solid fa-satellite-dish"></i> CONTACT</a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div id="mobile-nav-overlay" class="mobile-nav-overlay">
+    <ul>
+      <li><a href="#home" class="mobile-nav-link">HOME</a></li>
+      <li><a href="#about" class="mobile-nav-link">ABOUT</a></li>
+      <li><a href="#skills" class="mobile-nav-link">SKILLS</a></li>
+      <li><a href="#projects" class="mobile-nav-link">PROJECTS</a></li>
+      <li><a href="#achievements" class="mobile-nav-link">WINS</a></li>
+      <li><a href="#contact" class="mobile-nav-link">CONTACT</a></li>
+    </ul>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero-section">
+    <div class="hero-scanlines"></div>
+    <div class="hero-grid-overlay"></div>
+
+    <!-- Floating Pixel Particles -->
+    <div class="pixel-particles" id="hero-particles"></div>
+
+    <div class="hero-container">
+      <div class="hero-profile reveal">
+        <div class="profile-frame">
+          <div class="profile-corner tl"></div>
+          <div class="profile-corner tr"></div>
+          <div class="profile-corner bl"></div>
+          <div class="profile-corner br"></div>
+          <img src="image.png" alt="Prathibha R – ISE Student" id="profile-img" />
+          <div class="profile-glow"></div>
+        </div>
+        <div class="status-badge">
+          <span class="status-dot"></span> ONLINE — LEVEL 2 STUDENT
+        </div>
+      </div>
+
+      <div class="hero-text reveal">
+        <div class="hero-tag">// PLAYER ONE</div>
+        <h1 class="hero-name">
+          <span class="glitch" data-text="PRATHIBHA R">PRATHIBHA R</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-prefix">&gt; </span>
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-tagline">
+          Curious learner turning ideas into impactful projects
+        </p>
+
+        <!-- Stats Bar -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-label">XP</span>
+            <div class="stat-bar">
+              <div class="stat-fill xp-fill"></div>
+            </div>
+            <span class="stat-val">7.44</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">PROJECTS</span>
+            <div class="stat-bar">
+              <div class="stat-fill proj-fill"></div>
+            </div>
+            <span class="stat-val">1+</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">WINS</span>
+            <div class="stat-bar">
+              <div class="stat-fill wins-fill"></div>
+            </div>
+            <span class="stat-val">1ST</span>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary" id="hero-cta-btn">
+            <i class="fa fa-gamepad"></i> START GAME
+          </a>
+          <a href="#" class="btn btn-secondary" id="resume-download-btn" download="Prathibha_R_Resume.pdf">
+            <i class="fa fa-download"></i> DOWNLOAD RESUME
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/prathibha-r-09a84532b" target="_blank" rel="noopener" class="social-icon"
+            id="hero-linkedin" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/r-Prathibha" target="_blank" rel="noopener" class="social-icon" id="hero-github"
+            aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:prathibhar767@gmail.com" class="social-icon" id="hero-email" aria-label="Email">
+            <i class="fa fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>SCROLL DOWN</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about-section">
+    <div class="section-header reveal">
+      <div class="section-tag">// STAGE 01</div>
+      <h2 class="section-title">PLAYER PROFILE</h2>
+      <div class="title-underline"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card reveal" id="about-info-card">
+        <div class="card-header">
+          <i class="fa fa-id-card neon-icon"></i>
+          <span>IDENTITY</span>
+        </div>
+        <ul class="about-list">
+          <li><span class="about-label"><i class="fa fa-user"></i> Name</span><span class="about-val">Prathibha R</span>
+          </li>
+          <li><span class="about-label"><i class="fa fa-map-marker-alt"></i> Location</span><span
+              class="about-val">Mysuru, Karnataka</span></li>
+          <li><span class="about-label"><i class="fa fa-graduation-cap"></i> Role</span><span class="about-val">ISE
+              Student</span></li>
+          <li><span class="about-label"><i class="fa fa-envelope"></i> Email</span><span class="about-val"><a
+                href="mailto:prathibhar767@gmail.com">prathibhar767@gmail.com</a></span></li>
+        </ul>
+      </div>
+
+      <div class="about-card education-card reveal" id="about-edu-card">
+        <div class="card-header">
+          <i class="fa fa-university neon-icon cyan"></i>
+          <span>EDUCATION QUEST</span>
+        </div>
+        <div class="edu-info">
+          <div class="edu-degree">B.E. — Information Science & Engineering</div>
+          <div class="edu-college">Vidyavardhaka College of Engineering, Mysuru</div>
+          <div class="edu-meta">
+            <span class="edu-badge year-badge"><i class="fa fa-calendar"></i> 2024 – 2028</span>
+            <span class="edu-badge gpa-badge"><i class="fa fa-star"></i> GPA: 7.44</span>
+          </div>
+          <div class="gpa-bar-wrap">
+            <div class="gpa-label">Academic XP</div>
+            <div class="gpa-bar">
+              <div class="gpa-fill"></div>
+            </div>
+            <div class="gpa-score">74%</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-card quote-card reveal" id="about-quote-card">
+        <div class="card-header">
+          <i class="fa fa-quote-left neon-icon purple"></i>
+          <span>PLAYER MOTTO</span>
+        </div>
+        <blockquote class="player-quote">
+          "Every bug is a puzzle, every project is a quest — I play to learn and build to make a difference."
+        </blockquote>
+        <div class="quote-sig">— Prathibha R, Player One</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section skills-section">
+    <div class="section-header reveal">
+      <div class="section-tag">// STAGE 02</div>
+      <h2 class="section-title">SKILL TREE</h2>
+      <div class="title-underline cyan-line"></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Programming -->
+      <div class="skill-category reveal" id="skill-programming">
+        <div class="skill-cat-header">
+          <i class="fa fa-terminal"></i> Programming
+        </div>
+        <div class="skill-badges">
+          <div class="skill-badge" data-level="70">
+            <div class="badge-icon c-icon">C</div>
+            <span class="badge-name">C</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:70%"></div>
+            </div>
+          </div>
+          <div class="skill-badge" data-level="65">
+            <div class="badge-icon java-icon"><i class="fab fa-java"></i></div>
+            <span class="badge-name">Java</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:65%"></div>
+            </div>
+          </div>
+          <div class="skill-badge" data-level="60">
+            <div class="badge-icon py-icon"><i class="fab fa-python"></i></div>
+            <span class="badge-name">Python</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:60%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Web -->
+      <div class="skill-category reveal" id="skill-web">
+        <div class="skill-cat-header">
+          <i class="fa fa-globe"></i> Web Technologies
+        </div>
+        <div class="skill-badges">
+          <div class="skill-badge" data-level="68">
+            <div class="badge-icon html-icon"><i class="fab fa-html5"></i></div>
+            <span class="badge-name">HTML</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:68%"></div>
+            </div>
+          </div>
+          <div class="skill-badge" data-level="62">
+            <div class="badge-icon css-icon"><i class="fab fa-css3-alt"></i></div>
+            <span class="badge-name">CSS</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:62%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-category reveal" id="skill-db">
+        <div class="skill-cat-header">
+          <i class="fa fa-database"></i> Databases
+        </div>
+        <div class="skill-badges">
+          <div class="skill-badge" data-level="65">
+            <div class="badge-icon sql-icon">SQL</div>
+            <span class="badge-name">SQL</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:65%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-category reveal" id="skill-tools">
+        <div class="skill-cat-header">
+          <i class="fa fa-wrench"></i> Tools & Platforms
+        </div>
+        <div class="skill-badges">
+          <div class="skill-badge" data-level="72">
+            <div class="badge-icon git-icon"><i class="fab fa-github"></i></div>
+            <span class="badge-name">GitHub</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:72%"></div>
+            </div>
+          </div>
+          <div class="skill-badge" data-level="80">
+            <div class="badge-icon vscode-icon"><i class="fas fa-code"></i></div>
+            <span class="badge-name">VS Code</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IoT -->
+      <div class="skill-category reveal" id="skill-iot">
+        <div class="skill-cat-header">
+          <i class="fa fa-microchip"></i> IoT & Hardware
+        </div>
+        <div class="skill-badges">
+          <div class="skill-badge" data-level="65">
+            <div class="badge-icon ard-icon"><i class="fas fa-bolt"></i></div>
+            <span class="badge-name">Arduino</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:65%"></div>
+            </div>
+          </div>
+          <div class="skill-badge" data-level="60">
+            <div class="badge-icon esp-icon"><i class="fas fa-wifi"></i></div>
+            <span class="badge-name">ESP32</span>
+            <div class="badge-bar">
+              <div class="badge-fill" style="--target:60%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-category reveal" id="skill-soft">
+        <div class="skill-cat-header">
+          <i class="fa fa-users"></i> Soft Skills
+        </div>
+        <div class="soft-skills-wrap">
+          <span class="soft-chip"><i class="fa fa-comments"></i> Communication</span>
+          <span class="soft-chip"><i class="fa fa-handshake"></i> Teamwork</span>
+          <span class="soft-chip"><i class="fa fa-lightbulb"></i> Problem Solving</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section projects-section">
+    <div class="section-header reveal">
+      <div class="section-tag">// STAGE 03</div>
+      <h2 class="section-title">MISSION LOG</h2>
+      <div class="title-underline purple-line"></div>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card reveal" id="project-animal-sensor">
+        <div class="project-status-badge completed">COMPLETED</div>
+
+        <div class="project-top">
+          <div class="project-icon-wrap">
+            <i class="fa fa-shield-halved project-icon"></i>
+          </div>
+          <div class="project-category">Safety · IoT</div>
+        </div>
+
+        <h3 class="project-name">Animal Detecting Sensor</h3>
+        <p class="project-short">An intelligent sensor system that detects animals and children under vehicles to
+          prevent accidents and save lives.</p>
+
+        <div class="project-detail-collapse" id="project-detail-1">
+          <p class="project-long">An intelligent animal and child detection system designed to enhance safety around
+            vehicles by identifying the presence of living beings in blind spots, especially under parked or stationary
+            cars. The system uses sensors such as ultrasonic, infrared, or camera-based detection combined with basic
+            processing algorithms to continuously monitor the area beneath and around the vehicle. When an animal or
+            child is detected, the system immediately alerts the driver through visual or audio signals, preventing
+            accidental injuries during vehicle movement. This solution is particularly useful in residential areas,
+            parking lots, and crowded environments where visibility is limited.</p>
+        </div>
+
+        <div class="project-tech-row">
+          <span class="tech-tag"><i class="fa fa-microchip"></i> Sensors</span>
+          <span class="tech-tag"><i class="fa fa-code"></i> Programming</span>
+          <span class="tech-tag"><i class="fa fa-bolt"></i> IoT</span>
+        </div>
+
+        <div class="project-actions">
+          <button class="btn-expand" id="expand-project-1"
+            onclick="toggleDetail('project-detail-1', 'expand-project-1')">
+            <i class="fa fa-chevron-down"></i> READ MORE
+          </button>
+          <span class="project-live planned"><i class="fa fa-satellite-dish"></i> DEMO: PLANNED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section id="achievements" class="section achievements-section">
+    <div class="section-header reveal">
+      <div class="section-tag">// STAGE 04</div>
+      <h2 class="section-title">ACHIEVEMENTS UNLOCKED</h2>
+      <div class="title-underline gold-line"></div>
+    </div>
+
+    <div class="achievements-grid">
+
+      <!-- Hackathon Trophy -->
+      <div class="achievement-card hackathon reveal" id="ach-hackathon">
+        <div class="ach-glow-ring"></div>
+        <div class="ach-badge-wrap">
+          <div class="ach-badge gold">
+            <i class="fa fa-trophy"></i>
+          </div>
+          <div class="ach-stars">
+            <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+          </div>
+        </div>
+        <div class="ach-content">
+          <div class="ach-tag">🏆 HACKATHON — 1ST PLACE</div>
+          <h3 class="ach-title">Infothon</h3>
+          <p class="ach-desc">Team member. Built a platform to help farmers. <strong>Won First Place.</strong></p>
+          <div class="ach-meta">
+            <span class="ach-chip"><i class="fa fa-users"></i> Team Event</span>
+            <span class="ach-chip unlocked"><i class="fa fa-lock-open"></i> UNLOCKED</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certification -->
+      <div class="achievement-card cert reveal" id="ach-cert">
+        <div class="ach-glow-ring cyan-ring"></div>
+        <div class="ach-badge-wrap">
+          <div class="ach-badge cyan">
+            <i class="fa fa-certificate"></i>
+          </div>
+          <div class="ach-stars">
+            <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+          </div>
+        </div>
+        <div class="ach-content">
+          <div class="ach-tag">📜 CERTIFICATION</div>
+          <h3 class="ach-title">Prompt Engineering</h3>
+          <p class="ach-desc">Prompt Engineering Certification by <strong>Google (Coursera)</strong>, 2025.</p>
+          <div class="ach-meta">
+            <span class="ach-chip"><i class="fa fa-brain"></i> AI Skills</span>
+            <span class="ach-chip unlocked"><i class="fa fa-lock-open"></i> UNLOCKED</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section">
+    <div class="section-header reveal">
+      <div class="section-tag">// STAGE 05</div>
+      <h2 class="section-title">SEND A SIGNAL</h2>
+      <div class="title-underline"></div>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal" id="contact-info-panel">
+        <h3 class="contact-sub">Let's connect!</h3>
+        <p class="contact-desc">Whether it's a project, collaboration, or just a hello — I'm always game. Drop me a
+          message.</p>
+        <ul class="contact-details">
+          <li>
+            <a href="mailto:prathibhar767@gmail.com" class="contact-link" id="contact-email-link">
+              <div class="contact-icon-wrap"><i class="fa fa-envelope"></i></div>
+              <span>prathibhar767@gmail.com</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/prathibha-r-09a84532b" target="_blank" rel="noopener"
+              class="contact-link" id="contact-linkedin-link">
+              <div class="contact-icon-wrap cyan-icon"><i class="fab fa-linkedin-in"></i></div>
+              <span>linkedin.com/in/prathibha-r</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/r-Prathibha" target="_blank" rel="noopener" class="contact-link"
+              id="contact-github-link">
+              <div class="contact-icon-wrap purple-icon"><i class="fab fa-github"></i></div>
+              <span>github.com/r-Prathibha</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="contact-name">PLAYER NAME</label>
+          <div class="input-wrap">
+            <i class="fa fa-user"></i>
+            <input type="text" id="contact-name" name="name" placeholder="Your name..." required autocomplete="name" />
+          </div>
+          <span class="form-error" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="contact-email-input">EMAIL ADDRESS</label>
+          <div class="input-wrap">
+            <i class="fa fa-envelope"></i>
+            <input type="email" id="contact-email-input" name="email" placeholder="your@email.com" required
+              autocomplete="email" />
+          </div>
+          <span class="form-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="contact-message">MESSAGE PAYLOAD</label>
+          <div class="input-wrap textarea-wrap">
+            <i class="fa fa-comment-dots"></i>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Type your message..."
+              required></textarea>
+          </div>
+          <span class="form-error" id="message-error"></span>
+        </div>
+        <button type="submit" class="btn btn-primary full-btn" id="contact-submit-btn">
+          <i class="fa fa-paper-plane"></i> TRANSMIT MESSAGE
+        </button>
+        <div class="form-success" id="form-success" style="display:none;">
+          <i class="fa fa-check-circle"></i> Message transmitted successfully! I'll respond soon.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="pixel-bracket">&lt;</span>
+        <span class="logo-text">PR</span>
+        <span class="pixel-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">© 2025 Prathibha R. Coded with <i class="fa fa-heart neon-heart"></i> in Mysuru.</p>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/prathibha-r-09a84532b" target="_blank" rel="noopener"
+          class="footer-social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/r-Prathibha" target="_blank" rel="noopener" class="footer-social-icon"
+          aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:prathibhar767@gmail.com" class="footer-social-icon" aria-label="Email"><i
+            class="fa fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-scanline"></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
